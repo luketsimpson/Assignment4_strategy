@@ -22,6 +22,7 @@ public class DataEntryProcessor {
     // 2. PhysicianNotesStrategy
     // 3. AppointmentScheduleStrategy
     // No need to make changes to the logic!
+    /*
     public String process(String type, String input) {
 
         if (type.equalsIgnoreCase("patient")) {
@@ -64,5 +65,5 @@ public class DataEntryProcessor {
         }
 
         return "Unknown data type!";
-    }
+    }*/
 }
